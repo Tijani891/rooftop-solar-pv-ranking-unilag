@@ -1,0 +1,6 @@
+.idea/
+.venv/
+solar_env/
+*.pkl        # optional: if model is too large for GitHub (>100MB, but yours is 121KB so it's fine)
+__pycache__/
+*.pyc
